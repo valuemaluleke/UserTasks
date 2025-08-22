@@ -1,0 +1,11 @@
+bin/
+obj/
+**/*.user
+**/*.suo
+**/*.pdb
+**/.DS_Store
+.vs/
+*.sqlite
+*.db
+*.env
+secrets.json
